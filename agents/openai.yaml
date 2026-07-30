@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Organizer"
+  short_description: "Organize PDF papers after full-text review"
+  default_prompt: "Use $paper-organizer to read my uploaded PDF papers and organize them into English topic folders with complete English titles, core contribution notes, and first-author filenames."
